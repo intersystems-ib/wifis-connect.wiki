@@ -17,7 +17,7 @@
 #### Optional validation of WSDL schema
 * The SOAP definition of WiFIS especifies the message body as *XML.Any* to allow any HL7 without having to change the SOAP interface. This also allows sending any XML not meeting HL7 without rejection from Web service.
 * To facilitate testing and debugging it is possible to specify a filename for XML Schema (parameter *XMLSchemaFile*)
-     * This parameter indicates the path of a schema file XML that Web service uses to validate the format of the message (when the parameter *ValidateSchema* is activated).
+    * This parameter indicates the path of a schema file XML that Web service uses to validate the format of the message (when the parameter *ValidateSchema* is activated).
 
 ***
 ### Importació WSDL de WiFIS

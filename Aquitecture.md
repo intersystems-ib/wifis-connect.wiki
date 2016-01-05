@@ -35,3 +35,12 @@ Els circuits WiFIS definits actualment són: *Cites*, *eConsultes*, *Laboratori*
     * Els **Business Operation** que implementen la comunicació amb WiFIS.
 
 `FIGURE: Messages sending (HIS -> WiFIS)`
+
+### Recepció de missatges (WiFIS -> HIS)
+* La capa de recepció *WiFIS Easy Connect* inclou:
+    * Un **Business Service** (amb URL pròpia) para cadascun dels circuits que serà la interfície que rebi els missatges des de WiFIS.
+    * Una **Transformació de dades** que converteix els missatges WiFIS (HL7 XML v.2.5) en missatges HL7 (ER7).
+* La transformació del missatge *HL7 per adaptar-ho al HIS és responsabilitat del centre (o del desenvolupador del programari) i pot implementar-se com a part de la producció.
+* El que retorni el HIS es lliuréś a la capa WiFIS per generar allí el missatge ACK de resposta.
+
+`FIGURE: Receiving Messages (HIS -> WiFIS)`

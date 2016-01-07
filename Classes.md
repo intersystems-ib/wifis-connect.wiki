@@ -97,34 +97,34 @@
 #### TRANSFORMACIONS DE DADES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.DT.XML2HL7*||
-|*WiFIS.V201.DT.HL72XML*||
+|*WiFIS.V201.DT.XML2HL7*|Transforma GenericReq en EnsLib.HL7.Message|
+|*WiFIS.V201.DT.HL72XML*|Transforma EnsLib.HL7.Message en GenericReq|
 
 #### BUSINESS PROCESSES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.BP.Router*||
+|*WiFIS.V201.BP.Router*|*Busines Process* de enrutament d'un *GenericReq*. <br>Calcula el valor d'URL segons la destinació.<br>Gestiona la resposta síncrona.|
 
 #### ESQUEMES HL7
 | Component | Description |
 |---|---|
-|*WIFIS.hl7*||
+|*WIFIS.hl7*|Esquema HL7 (estén d'estàndard 2.5) específic per WiFIS. <br>Conté modificació en OBX.5 perquè la seva estructura de dades depengui del definit en OBX.2 i s'exporti converteixi a format XML correctament.<br>Inclou a més algunes de les taules d'usuari definides en WIFIS.|
 
 #### UTILITATS
 | Component | Description |
 |---|---|
-|*WiFIS.V201.Utils.Functions*||
+|*WiFIS.V201.Utils.Functions*|Llibreria de funcions útils per WiFIS.|
 
 #### ESTADÍSTIQUES
 | Component | Description |
 |---|---|
-|*WiFIS.Stats.Messages*||
+|*WiFIS.Stats.Messages*|Classe persistent (taula) per emmagatzemar recompte de missatges.|
 
 #### CONFIGURACIÓ
 | Component | Description |
 |---|---|
-|*WiFIS.Config.Centro*||
-|*WiFIS.V201.Web.ConfigCentro*||
+|*WiFIS.Config.Centro*|Classe persistent (taula) de centres i URLs.|
+|*WiFIS.V201.Web.ConfigCentro*|Pàgina web per mantenir la taula de centres.|
 
 #### ALTRES
 | Component | Description |

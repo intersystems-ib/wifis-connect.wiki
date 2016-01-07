@@ -26,18 +26,19 @@
 #### DATA TRANSFORMATIONS
 | Component | Description |
 |---|---|
-|*WiFIS.V201.DT.XML2HL7*||
-|*WiFIS.V201.DT.HL72XML*||
+|*WiFIS.V201.DT.XML2HL7*|Transforms GenericReq en EnsLib.HL7.Message|
+|*WiFIS.V201.DT.HL72XML*|Transforms EnsLib.HL7.Message en GenericReq|
 
 #### BUSINESS PROCESSES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.BP.Router*||
+|*WiFIS.V201.BP.Router*|Business Process for Routing a GenericReq. <br>Calculates the value of URL following the destination.<br>Manages the synchronous response.|
 
 #### HL7 SCHEMAS
 | Component | Description |
 |---|---|
-|*WIFIS.hl7*||
+|*WIFIS.hl7*|HL7 schema (extends standard 2.5) specific for WiFIS.<br>OBX.5 contains modifications to the data structure defined in dependent on OBX.2 and exported correctly converted to XML format.
+It also includes some of the user-defined tables wifis.|
 
 #### TOOLS
 | Component | Description |

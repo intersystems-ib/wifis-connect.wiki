@@ -37,8 +37,7 @@
 #### HL7 SCHEMAS
 | Component | Description |
 |---|---|
-|*WIFIS.hl7*|HL7 schema (extends standard 2.5) specific for WiFIS.<br>OBX.5 contains modifications to the data structure defined in dependent on OBX.2 and exported correctly converted to XML format.
-It also includes some of the user-defined tables wifis.|
+|*WIFIS.hl7*|HL7 schema (extends standard 2.5) specific for WiFIS.<br>OBX.5 contains modifications to the data structure defined in dependent on OBX.2 and exported correctly converted to XML format.<br>It also includes some of the user-defined tables wifis.|
 
 #### TOOLS
 | Component | Description |

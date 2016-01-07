@@ -4,3 +4,4 @@
 * [Business Services] (https://github.com/intersystems-ib/WiFIS/wiki/Business-Services)
 * [Messages] (https://github.com/intersystems-ib/WiFIS/wiki/Messages)
     * [WiFIS.Msg.GenericReq] (https://github.com/intersystems-ib/WiFIS/wiki/Messages#wifismsggenericreq)
+    * [WiFIS.BS.s1.WSResposta] (https://github.com/intersystems-ib/WiFIS/wiki/Messages#wifisbss1wsresposta)

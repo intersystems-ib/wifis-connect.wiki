@@ -11,13 +11,13 @@
 #### MESSAGES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.Msg.GenericReq*||
+|*WiFIS.V201.Msg.GenericReq*|WiFIS Message with HL7 XML|
 
 #### BUSINESS OPERATIONS - WEBSERVICES CLIENTS
 | Component | Description |
 |---|---|
-|*WiFIS.V201.BO.WIFISHL7Port*||
-|*WiFIS.V201.WSC.Cites.CitesSoap*||
+|*WiFIS.V201.BO.WIFISHL7Port*|Business Operation to send messages to WiFIS WebServices|
+|*WiFIS.V201.WSC.Cites.CitesSoap*|WebService Client for Appointments|
 |*WiFIS.V201.WSC.ConsultaDades.ConsultaDadesSoap*||
 |*WiFIS.V201.WSC.Derivacions.DerivacionsSoap*||
 |*WiFIS.V201.WSC.Laboratori.LaboratoriSoap*||

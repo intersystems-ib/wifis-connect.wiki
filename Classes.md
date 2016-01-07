@@ -37,34 +37,34 @@
 #### HL7 SCHEMAS
 | Component | Description |
 |---|---|
-|*WIFIS.hl7*|HL7 schema (extends standard 2.5) specific for WiFIS.<br>OBX.5 contains modifications to the data structure defined in dependent on OBX.2 and exported correctly converted to XML format.<br>It also includes some of the user-defined tables wifis.|
+|*WIFIS.hl7*|HL7 schema (extends standard 2.5) specific for WiFIS.<br>Contains modification in OBX.5 to the data structure defined in dependent on OBX.2 and exported correctly converted to XML format.<br>It also includes some of the tables defined in WiFIS.|
 
 #### TOOLS
 | Component | Description |
 |---|---|
-|*WiFIS.V201.Utils.Functions*||
+|*WiFIS.V201.Utils.Functions*|Useful Library of functions for WiFIS|
 
 #### STATISTICS
 | Component | Description |
 |---|---|
-|*WiFIS.Stats.Messages*||
+|*WiFIS.Stats.Messages*|Persistent Class (table) for save messages numbers|
 
 #### CONFIGURATION
 | Component | Description |
 |---|---|
-|*WiFIS.Config.Centro*||
-|*WiFIS.V201.Web.ConfigCentro*||
+|*WiFIS.Config.Centro*|Persistent Class (table) for centers and URLs|
+|*WiFIS.V201.Web.ConfigCentro*|Web application to manage centers table|
 
 #### OTHER
 | Component | Description |
 |---|---|
-|*WiFIS.Info*||
+|*WiFIS.Info*|WiFIS easy connect Information class|
 
 #### TESTS
 | Component | Description |
 |---|---|
-|*WiFIS.V201.Test.Prod*||
-|*WiFIS.V201.Test.ProdSAML*||
+|*WiFIS.V201.Test.Prod*|Example Production to test WiFIS components|
+|*WiFIS.V201.Test.ProdSAML*|Example Production using SAML header |
 
 
 ***
@@ -73,26 +73,26 @@
 | Component | Description |
 |---|---|
 |*WiFIS.V201.BS.Service*| Superclase de tots els *Business Service* de *WiFIS*.<br>Implementa el comportament comú.|  
-|*WiFIS.V201.BS.Cites.CitesSoap*||
-|*WiFIS.V201.BS.ConsultaDades.ConsultaDadesSoap*||
-|*WiFIS.V201.BS.Derivacions.DerivacionsSoap*||
-|*WiFIS.V201.BS.Laboratori.LaboratoriSoap*||
-|*WiFIS.V201.BS.Notificacions.NotificacionsSoap*||
+|*WiFIS.V201.BS.Cites.CitesSoap*|WebService generat para Cites|
+|*WiFIS.V201.BS.ConsultaDades.ConsultaDadesSoap*|WebService generat para ConsultaDades|
+|*WiFIS.V201.BS.Derivacions.DerivacionsSoap*|WebService generat para Derivacions|
+|*WiFIS.V201.BS.Laboratori.LaboratoriSoap*|WebService generat para Laboratori|
+|*WiFIS.V201.BS.Notificacions.NotificacionsSoap*|WebService generat para Notificacions|
 
 #### MISSATGES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.Msg.GenericReq*||
+|*WiFIS.V201.Msg.GenericReq*|Missatge WiFIS que conté el HL7 XML|
 
 #### BUSINESS OPERATIONS - CLIENTS WEBSERVICES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.BO.WIFISHL7Port*||
-|*WiFIS.V201.WSC.Cites.CitesSoap*||
-|*WiFIS.V201.WSC.ConsultaDades.ConsultaDadesSoap*||
-|*WiFIS.V201.WSC.Derivacions.DerivacionsSoap*||
-|*WiFIS.V201.WSC.Laboratori.LaboratoriSoap*||
-|*WiFIS.V201.WSC.Notificacions.NotificacionsSoap*||
+|*WiFIS.V201.BO.WIFISHL7Port*|*Business Operation* que envia missatges a WebServices WiFIS.|
+|*WiFIS.V201.WSC.Cites.CitesSoap*|Client WebService para Cites|
+|*WiFIS.V201.WSC.ConsultaDades.ConsultaDadesSoap*|Client WebService para ConsultaDades|
+|*WiFIS.V201.WSC.Derivacions.DerivacionsSoap*|Client WebService para Derivacions|
+|*WiFIS.V201.WSC.Laboratori.LaboratoriSoap*|Client WebService para Laboratori|
+|*WiFIS.V201.WSC.Notificacions.NotificacionsSoap*|Client WebService para Notificacions|
 
 #### TRANSFORMACIONS DE DADES
 | Component | Description |

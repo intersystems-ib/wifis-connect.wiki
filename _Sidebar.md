@@ -13,3 +13,4 @@
 * [Sending Configuration] (https://github.com/intersystems-ib/WiFIS/wiki/Sending-Configuration)
 * [Classes] (https://github.com/intersystems-ib/WiFIS/wiki/Classes)
 * [Installation Process] (https://github.com/intersystems-ib/WiFIS/wiki/Installation-Process)
+* [HC3SA Installation Guide] (https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide)

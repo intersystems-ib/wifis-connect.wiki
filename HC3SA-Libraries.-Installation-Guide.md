@@ -30,3 +30,11 @@
 #### Enllaçar llibreries amb Ensemble
 ##### Java Gateway
 * Per poder invocar llibreries Java des de Ensemble és necessari tenir un Java Gateway en servei, pot iniciar-se manualment o a través d'un servei de Ensemble.
+    1. Obrir la producció de prova **WiFIS.V201.Test.ProdSAML** i configurar el servei **JavaGateway**:
+        1. **Port** – port per a comunicacions entre Java Gateway i classes Java. Ha de ser un port disponible en el servidor (per defecte 55555).
+        2. **JavaHome** – ruta del JDK instal·lat en el servidor.
+        3. **Ruta de classe** – ruta a les llibreries externes necessàries (veure *classpath.txt* generat en invocar *run.bat*)
+        4. **Arxiu log** – ruta a un arxiu que contindrà el log d'aquest servei.
+    2. Importar classes en Ensemble:
+        1. *Studio > Herramientas > Complementos ... > Asistente de Java Gateway*. Ha d'utilitzar-se el mateix port i rutes de classes que les configurades en el servei *JavaGateway* de la producció.
+    3. Com a resultat de la importació es generaran en Ensemble les classes **hc3sa.saml.ProxyHC3SAML**, *java.*\*, *javax.*\*, etc.

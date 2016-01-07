@@ -5,7 +5,7 @@
     * Change the superclass to *WIFIS.BS.V1Service*. This class has the implementation generic for all *Business Services* of WiFIS.
     * The implementation of each Web Service method calls a generic method of super class using as parameter the name of the workflow and the operation performed:
 
-      `quit ..Forward(any,"eConsultes","ConfirmarAccio")`
+      `quit ..Forward(any,"Cites",$$$CurrentMethod)`
 
 ### Common implementation for Web Services
 *WIFIS.BS.V1Service* class is the super class of all *WiFIS Business Services* and contains the common implementation for all of them.
@@ -27,7 +27,7 @@
     * Canviar la super classe a *WIFIS.BS.V1Service*. Aquesta classe conté la implementació genèrica a tots els *Business Services* de WiFIS.
     * La implementació de cada mètode del servei web crida a un mètode genèric de la super classe utilitzant com paràmetres el nom del circuit i de la operació a realitzar:
 
-      `quit ..Forward(any,"eConsultes","ConfirmarAccio")`
+      `quit ..Forward(any,"Cites",$$$CurrentMethod)`
 
 ### Implementació comú als Serveis Web
 La classe *WIFIS.BS.V1Service* és la super classe de tots els *Business Services WiFIS* i conté la implementació comú per tots ells.

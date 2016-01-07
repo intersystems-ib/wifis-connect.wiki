@@ -10,4 +10,4 @@
     * [InterSystems Tool Box] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#intersystems-tool-box-itb)
     * [WiFIS.Msg.GenericReq -> EnsLib.HL7.Message] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#transformation-wifismsggenericreq---enslibhl7message)
     * [EnsLib.HL7.Message -> EnsLib.HL7.Message] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#transformation-enslibhl7message---enslibhl7message)
-*[Sending Configuration] (https://github.com/intersystems-ib/WiFIS/wiki/Sending-Configuration)
+* [Sending Configuration] (https://github.com/intersystems-ib/WiFIS/wiki/Sending-Configuration)

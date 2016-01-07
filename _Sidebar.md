@@ -3,3 +3,4 @@
 * [Arquitecture] (https://github.com/intersystems-ib/WiFIS/wiki/Aquitecture)
 * [Business Services] (https://github.com/intersystems-ib/WiFIS/wiki/Business-Services)
 * [Messages] (https://github.com/intersystems-ib/WiFIS/wiki/Messages)
+    * [WiFIS.Msg.GenericReq] (https://github.com/intersystems-ib/WiFIS/wiki/Messages#wifismsggenericreq)

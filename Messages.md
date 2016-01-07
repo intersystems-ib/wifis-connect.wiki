@@ -11,7 +11,7 @@
 | *Tipo* |   Web Service calling method<br>Operation to perform (DemanarNova, Cancelar, etc.)                                                                                                                          |
 | *DatosXML* |   HL7 XML message received or to send                                                                                                                          |
 | *URL* |  URL to invoke the Web service to send a message to the destination <br> It is filled before passing to the Business Operation, this way you can call multiple destinations centers using the same Business Operation                                                                                                                           |
-| *SAMLTicket* | SAML ticket to use in a webservice WiFIS invocation.                                                                                                                            |
+| *SAMLTicket* | SAML ticket to use in a WiFIS webservice invocation.                                                                                                                            |
 ***
 
 * Els components de la capa *WiFIS Easy Connect* generen o reben missatges de Ensemble que tenen un format específic descrit en les taules especificades a continuació.
@@ -21,10 +21,10 @@
 #### WiFIS.Msg.GenericReq
 | Field  | Details                                                                                                                     |
 |--------|-----------------------------------------------------------------------------------------------------------------------------|
-| *Origen* | Field MSH.4 message origin. <br> Extracted by *Business Service WiFIS* when the message has been received.<br> Format: [EP\|UP].Centre |
-|  Destino      |  Field MSH.6 message destination <br> Extracted by "Business Service WiFIS* when the message has been received.<br> Format: [EP\|UP].Centre                                                                                                                           |
-| *Servicio* |  Servicio WiFIS invocado: eConsultes, Cites, Laboratori, ConsultaDades, etc.                                                                                                                           |
-| *Tipo*       |   Método del servicio web invocado<br>Es la operación a realizar (DemanarNova, Cancelar, etc.)                                                                                                                          |
-| *DatosXML*        |   Mensaje XML de HL7 recibido o a enviar                                                                                                                          |
-| *URL*       |  La URL del servicio web a invocar para enviar un mensaje al destino <br>Se rellena antes de pasarlo al Business Operation, de esta forma se puede llamar a varios centros destinos utilizando el mismo Business Operation                                                                                                                           |
-|   *SAMLTicket*     |  Ticket SAML que se desea utilizar en la llamada a un webservice WiFIS.                                                                                                                            |
+| *Origen* | El camp MSH.4 d'Origen del missatge. <br>Extret per *Business Service WiFIS* quan rep el missatge. <br>Format: [EP\|UP].Centre |
+|  Destino      |  El camp MSH.6 destinació del missatge. <br>Extret per *Business Service WiFIS* quan rep el missatge. <br>Format: [EP\|UP].Centre                                                                                                                          |
+| *Servicio* |  Servei WiFIS invocat: eConsultes, Cites, Laboratori, ConsultaDades, etc.                                                                                                                           |
+| *Tipo*       |   Mètode del servei web invocat<br>És la operació a realitzar (DemanarNova, Cancelar, etc.)                                                                                                                          |
+| *DatosXML*        |   Missatge XML de HL7 rebut o a enviar                                                                                                                          |
+| *URL*       |  La URL del servei web a invocar per enviar un missatge a la destinació<br>S'ompla abans de passar-ho al *Business Operation*, d'aquesta forma es pot cridar a diversos centres destinacions utilitzant el mateix *Business Operation*                                                                                                                           |
+|   *SAMLTicket*     |  Tiquet SAML que es desitja utilitzar en la trucada a un webservice WiFIS.                                                                                                                       |

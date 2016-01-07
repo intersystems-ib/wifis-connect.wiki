@@ -6,3 +6,4 @@
     * [WiFIS.Msg.GenericReq] (https://github.com/intersystems-ib/WiFIS/wiki/Messages#wifismsggenericreq)
     * [WiFIS.BS.s1.WSResposta] (https://github.com/intersystems-ib/WiFIS/wiki/Messages#wifisbss1wsresposta)
 * [Business Operations] (https://github.com/intersystems-ib/WiFIS/wiki/Business-Operations)
+* [Data Transformations] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations)

@@ -12,6 +12,12 @@
 | *DatosXML* |   HL7 XML message received or to send                                                                                                                          |
 | *URL* |  URL to invoke the Web service to send a message to the destination <br> It is filled before passing to the Business Operation, this way you can call multiple destinations centers using the same Business Operation                                                                                                                           |
 | *SAMLTicket* | SAML ticket to use in a WiFIS webservice invocation.                                                                                                                            |
+
+#### WiFIS.BS.s1.WSResposta
+* Synchronous Reply Message that allows report errors in the reception of the message.
+* The Field **LlistaMissatges** is a list of type **WiFIS.BS.s1.WSMissatge**.
+
+
 ***
 
 * Els components de la capa *WiFIS Easy Connect* generen o reben missatges de Ensemble que tenen un format específic descrit en les taules especificades a continuació.
@@ -28,3 +34,7 @@
 | *DatosXML*        |   Missatge XML de HL7 rebut o a enviar                                                                                                                          |
 | *URL*       |  La URL del servei web a invocar per enviar un missatge a la destinació<br>S'ompla abans de passar-ho al *Business Operation*, d'aquesta forma es pot cridar a diversos centres destinacions utilitzant el mateix *Business Operation*                                                                                                                           |
 |   *SAMLTicket*     |  Tiquet SAML que es desitja utilitzar en la trucada a un webservice WiFIS.                                                                                                                       |
+
+#### WiFIS.Msg.GenericReq
+* Missatge de resposta síncrona que permet informar d'errors que ocorren en la recepció del missatge.
+• El camp **LlistaMissatges** és una llista de tipus **WIFIS.BS.s1.WSMissatge**.

@@ -1,8 +1,8 @@
 #### SERVICES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.BS.Service*| Superclass for all of *WiFIS Business Service*.<br>Implements the common behavior.|  
-|*WiFIS.V201.BS.Cites.CitesSoap*|WebService generated for Appointments (Cites).|
+|*WiFIS.V201.BS.Service*| Superclass for all of *WiFIS Business Service*.<br>Implements the common behavior|  
+|*WiFIS.V201.BS.Cites.CitesSoap*|WebService generated for Appointments (Cites)|
 |*WiFIS.V201.BS.ConsultaDades.ConsultaDadesSoap*|WebService generated for Data Query (ConsultaDades) |
 |*WiFIS.V201.BS.Derivacions.DerivacionsSoap*|WebService generated for Referrals (Derivacions)|
 |*WiFIS.V201.BS.Laboratori.LaboratoriSoap*|WebService generated for Laboratory (Laboratori)|
@@ -17,11 +17,11 @@
 | Component | Description |
 |---|---|
 |*WiFIS.V201.BO.WIFISHL7Port*|Business Operation to send messages to WiFIS WebServices|
-|*WiFIS.V201.WSC.Cites.CitesSoap*|WebService Client for Appointments|
-|*WiFIS.V201.WSC.ConsultaDades.ConsultaDadesSoap*||
-|*WiFIS.V201.WSC.Derivacions.DerivacionsSoap*||
-|*WiFIS.V201.WSC.Laboratori.LaboratoriSoap*||
-|*WiFIS.V201.WSC.Notificacions.NotificacionsSoap*||
+|*WiFIS.V201.WSC.Cites.CitesSoap*|WebService Client for Appointments (Cites)|
+|*WiFIS.V201.WSC.ConsultaDades.ConsultaDadesSoap*|WebService Client for Data Query (ConsultaDades) |
+|*WiFIS.V201.WSC.Derivacions.DerivacionsSoap*|WebService Client for Referrals (Derivacions)|
+|*WiFIS.V201.WSC.Laboratori.LaboratoriSoap*|WebService Client for Laboratory (Laboratori)|
+|*WiFIS.V201.WSC.Notificacions.NotificacionsSoap*|WebService Client for Notifications (Notificacions)|
 
 #### DATA TRANSFORMATIONS
 | Component | Description |

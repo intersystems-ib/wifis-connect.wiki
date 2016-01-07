@@ -8,4 +8,8 @@
 |Directori|Fitxer(s)|Descripció|
 |---|---|---|
 |**/cert**|test.\*|Certificados de seguridad generados para hacer pruebas en WiFIS Easy Connect.<br>**¡ESTOS CERTIFICADOS NO SON VÁLIDOS PARA PRODUCCIÓN!**|
-|**/cert**|test.\*|Certificados de seguridad generados para hacer pruebas en WiFIS Easy Connect.<br>**¡ESTOS CERTIFICADOS NO SON VÁLIDOS PARA PRODUCCIÓN!**|
+|**/config**|hccsa.properties|Fitxer de configuració de la llibreria HC3SA (veure documentació [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
+||parameters.properties|Fitxer que conté els atributs que s'inseriran en capçalera SAML (veure atributs obligatoris en documentació [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
+|**/lib**|\*.jar|Llibreries necessàries per a l'execució de HC3SA.|
+|**/**|hc3saSamlProxy.jar|Proxy que utilitzarà Ensemble per invocar la generació de capçalera SAML des de les llibreries HC3SA.|
+||run.bat<br>run.sh|Script per executar una prova simple utilitzant hc3saSamlProxy.jar<br>run.bat para Windows i run.sh para Unix|

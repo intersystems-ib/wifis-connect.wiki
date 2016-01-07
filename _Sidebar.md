@@ -7,3 +7,6 @@
     * [WiFIS.BS.s1.WSResposta] (https://github.com/intersystems-ib/WiFIS/wiki/Messages#wifisbss1wsresposta)
 * [Business Operations] (https://github.com/intersystems-ib/WiFIS/wiki/Business-Operations)
 * [Data Transformations] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations)
+    * [InterSystems Tool Box] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#intersystems-tool-box-itb)
+    * [WiFIS.Msg.GenericReq -> EnsLib.HL7.Message] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#transformation-wifismsggenericreq---enslibhl7message)
+    * [EnsLib.HL7.Message -> EnsLib.HL7.Message] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#transformation-enslibhl7message---enslibhl7message)

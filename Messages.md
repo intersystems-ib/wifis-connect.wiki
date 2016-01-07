@@ -17,7 +17,12 @@
 * Synchronous Reply Message that allows report errors in the reception of the message.
 * The Field **LlistaMissatges** is a list of type **WiFIS.BS.s1.WSMissatge**.
 
+Each element can contain an error in the following format:
 
+| Field  | Details                                                                                                                     |
+|--------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Codi* | WiFIS error code (*WIFIS_INVALID*, etc.) |
+|  *Descripcio* |  String with the description of the error |
 ***
 
 * Els components de la capa *WiFIS Easy Connect* generen o reben missatges de Ensemble que tenen un format específic descrit en les taules especificades a continuació.
@@ -25,7 +30,7 @@
 * Els *Business Operations* de *WiFIS Easy Connect* han de rebre el missatge HL7 a enviar com un **WiFIS.Msg.GenericReq**, i retornen la resposta síncrona del centre de destinació com **WIFIS.BS.s1.WSResposta**.
 
 #### WiFIS.Msg.GenericReq
-| Field  | Details                                                                                                                     |
+| Camp  | Detalls                                                                                                                     |
 |--------|-----------------------------------------------------------------------------------------------------------------------------|
 | *Origen* | El camp MSH.4 d'Origen del missatge. <br>Extret per *Business Service WiFIS* quan rep el missatge. <br>Format: [EP\|UP].Centre |
 |  Destino      |  El camp MSH.6 destinació del missatge. <br>Extret per *Business Service WiFIS* quan rep el missatge. <br>Format: [EP\|UP].Centre                                                                                                                          |
@@ -37,4 +42,12 @@
 
 #### WiFIS.Msg.GenericReq
 * Missatge de resposta síncrona que permet informar d'errors que ocorren en la recepció del missatge.
-• El camp **LlistaMissatges** és una llista de tipus **WIFIS.BS.s1.WSMissatge**.
+* El camp **LlistaMissatges** és una llista de tipus **WIFIS.BS.s1.WSMissatge**.
+
+Cada element permet contenir un error amb el següent format:
+
+| Camp  | Detalls                                                                                                                     |
+|--------|-----------------------------------------------------------------------------------------------------------------------------|
+| *Codi* | Codi d'error WiFIS (*WIFIS_INVALID*, etc.) |
+|  *Descripcio* | Cadena de text que descriu l'error |
+

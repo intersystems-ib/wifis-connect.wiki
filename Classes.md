@@ -129,10 +129,10 @@
 #### ALTRES
 | Component | Description |
 |---|---|
-|*WiFIS.Info*||
+|*WiFIS.Info*|Classe d'informació sobre *WiFIS Easy Connect*|
 
 #### TESTES
 | Component | Description |
 |---|---|
-|*WiFIS.V201.Test.Prod*||
-|*WiFIS.V201.Test.ProdSAML*||
+|*WiFIS.V201.Test.Prod*|Producció d'exemple per provar components WiFIS|
+|*WiFIS.V201.Test.ProdSAML*|Producció d'exemple que utilitza capçalera SAML|

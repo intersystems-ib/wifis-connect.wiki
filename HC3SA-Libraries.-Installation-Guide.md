@@ -29,6 +29,8 @@
        
        ![](https://www.intersystems.com/assets/sites/10/WiFIS_hccsa.prop_.png)
     3. Executar *run.bat* o *run.sh* i comprovar que s'imprimeix per pantalla la capçalera SAML generada.
+
+       ![](https://www.intersystems.com/assets/sites/10/WiFIS_RunBat2.png)
     4. L'execució de la prova genera el fitxer *classpath.txt* que conté la ruta exacta a les llibreries que s'han utilitzat com *CLASSPATH* i que s'han de tenir en compte a l'hora de configurar el Java Gateway en Ensemble.
 
 #### Enllaçar llibreries amb Ensemble
@@ -41,4 +43,9 @@
         4. **Arxiu log** – ruta a un arxiu que contindrà el log d'aquest servei.
     2. Importar classes en Ensemble:
         1. *Studio > Herramientas > Complementos ... > Asistente de Java Gateway*. Ha d'utilitzar-se el mateix port i rutes de classes que les configurades en el servei *JavaGateway* de la producció.
+
+       ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import1.png)
+       ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import2.png)
+       ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import3.png)
+
     3. Com a resultat de la importació es generaran en Ensemble les classes **hc3sa.saml.ProxyHC3SAML**, *java.*\*, *javax.*\*, etc.

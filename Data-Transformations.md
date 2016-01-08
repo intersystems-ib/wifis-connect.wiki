@@ -36,7 +36,7 @@
 | **WiFIS.Msg.GenericReq** <br>*Origen*<br>*Destino*<br>**Servicio**\*<br>**Tipo**\*<br>**DatosXML**\*<br>*URL*<br>*SAMLTicket* | EnsLib.HL7.Message Category 2.5 |
 
 * La classe de transformació de dades **WIFIS.DT.XML2HL7** transforma un missatge *WiFIS* en un missatge **ENSLIB.HL7.Message** versió 2.5 i del tipus de missatge corresponent.
-* \* Per no perdre informació, es copia la informació dels camps *Servicio* i *Tipo* (que no estan en *DatosXML*), en el segment MSH del missatge destino.
+* \* Per no perdre informació, es copia la informació dels camps *Servicio* i *Tipo* (que no estan en *DatosXML*), en el segment MSH del missatge de destinació.
 
 #### Transformació EnsLib.HL7.Message -> EnsLib.HL7.Message
 |Missatge Origen|Missatge Destinació|

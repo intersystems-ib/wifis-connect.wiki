@@ -9,10 +9,10 @@
 |---|---|---|
 |**/cert**|test.\*|Security certificates generated for testing in *WiFIS Easy Connect*.<br>**THESE CERTIFICATES ARE NOT VALID FOR PRODUCTION!**|
 |**/config**|hccsa.properties|Configuration file from HC3SA library (see documentation [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
-||parameters.properties|Fitxer que conté els atributs que s'inseriran en capçalera SAML (veure atributs obligatoris en documentació [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
-|**/lib**|\*.jar|Llibreries necessàries per a l'execució de HC3SA.|
-|**/**|hc3saSamlProxy.jar|Proxy que utilitzarà Ensemble per invocar la generació de capçalera SAML des de les llibreries HC3SA.|
-||run.bat<br>run.sh|Script per executar una prova simple utilitzant hc3saSamlProxy.jar<br>run.bat para Windows i run.sh para Unix|
+||parameters.properties|File containing the attributes that will be included into SAML header (see attributes required documentation [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
+|**/lib**|\*.jar|Needed Libraries for HC3SA execution.|
+|**/**|hc3saSamlProxy.jar|Proxy will use Ensemble to invoke generating SAML header from libraries HC3SA.|
+||run.bat<br>run.sh|Script to run a simple test using *hc3saSamlProxy.jar* <br> *run.bat* for Windows and *run.sh* for Unix|
 
 #### Configuració
 ##### Java Development Kit

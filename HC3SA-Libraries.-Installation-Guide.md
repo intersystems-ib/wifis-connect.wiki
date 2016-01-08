@@ -19,36 +19,36 @@
 * *Java Development Kit version 8* must be installed on the Ensemble server.
 * The tests were performed with version *jdk1.8.0_65*.
 
-##### Execució de Prova Simple
-* És recomanable fer una prova simple per verificar que la llibreria funciona correctament en el servidor abans d'enllaçar-la amb Ensemble:
+##### Simple Test Execution
+* It is advisable to take a simple test to verify that the library works correctly on the server before linking with Ensemble:
 
-    1. Editar el fitxer *run.bat* o *run.sh* i modificar la secció *CONFIG* per establir les rutes de JDK i les llibreries del servidor.
+    1. Edit the file *run.bat* or *run.sh* to modify the section *CONFIG* to establish routes and JDK libraries server.
        
        ![](https://www.intersystems.com/assets/sites/10/WiFIS_RunBat.png)
-    2. Editar fitxers de configuració de *hccsa.properties* i *parameters.properties* segons sigui necessari.
+    2. Editing configuration files *hccsa.properties* and *parameters.properties* as needed.
        
        ![](https://www.intersystems.com/assets/sites/10/WiFIS_hccsa.prop_.png)
-    3. Executar *run.bat* o *run.sh* i comprovar que s'imprimeix per pantalla la capçalera SAML generada.
+    3. Execute *run.bat* or *run.sh* to check the screen output with the SAML header generated.
 
        ![](https://www.intersystems.com/assets/sites/10/WiFIS_RunBat2.png)
-    4. L'execució de la prova genera el fitxer *classpath.txt* que conté la ruta exacta a les llibreries que s'han utilitzat com *CLASSPATH* i que s'han de tenir en compte a l'hora de configurar el Java Gateway en Ensemble.
+    4. The execution of the test generates the file *classpath.txt* that has the exact path to the libraries to use as *CLASSPATH* and they will be needed for Java Gateway in Ensemble configuration.
 
-#### Enllaçar llibreries amb Ensemble
+#### Link libreries with Ensemble
 ##### Java Gateway
-* Per poder invocar llibreries Java des de Ensemble és necessari tenir un Java Gateway en servei, pot iniciar-se manualment o a través d'un servei de Ensemble.
-    1. Obrir la producció de prova **WiFIS.V201.Test.ProdSAML** i configurar el servei **JavaGateway**:
-        1. **Port** – port per a comunicacions entre Java Gateway i classes Java. Ha de ser un port disponible en el servidor (per defecte 55555).
-        2. **JavaHome** – ruta del JDK instal·lat en el servidor.
-        3. **Ruta de classe** – ruta a les llibreries externes necessàries (veure *classpath.txt* generat en invocar *run.bat*)
-        4. **Arxiu log** – ruta a un arxiu que contindrà el log d'aquest servei.
-    2. Importar classes en Ensemble:
-        1. *Studio > Herramientas > Complementos ... > Asistente de Java Gateway*. Ha d'utilitzar-se el mateix port i rutes de classes que les configurades en el servei *JavaGateway* de la producció.
+* To invoke Java libraries from Ensemble it is necessary to have a Java Gateway service, you can start it manually or through an Ensemble service.
+    1. Open a Test Production **WiFIS.V201.Test.ProdSAML** and configure the service **JavaGateway**:
+        1. **Port** – port for communications between Java Gateway and Java classes. It must be an available port in the server (by default 55555).
+        2. **JavaHome** – path of JDK in the server.
+        3. **Class path** – path to the needed external libraries (view *classpath.txt* generated after running *run.bat*)
+        4. **Log File** – path to the file that will save the log of this service.
+    2. Import classes into Ensemble:
+        1. *Studio > Tools > Complements ... > Java Gateway Wizard*. It must be used the same port and Classpath of the  *JavaGateway*.
 
        ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import1.png)
        ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import2.png)
        ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import3.png)
 
-    3. Com a resultat de la importació es generaran en Ensemble les classes **hc3sa.saml.ProxyHC3SAML**, *java.*\*, *javax.*\*, etc.
+    3. As a result of importing it will be generated the classes **hc3sa.saml.ProxyHC3SAML**, *java.*\*, *javax.*\*, etc.
 
 
 ***

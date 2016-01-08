@@ -67,8 +67,23 @@ La producció d'exemple utilitza (per defecte) els següents directoris:
 
 > L'apartat [WiFIS.V201.Test.Prod](https://github.com/intersystems-ib/WiFIS/wiki/Example-Productions#wifisv201testprod) detalla els components i configuracions més importants de la producció excepte els de SAML.
 
-> Per a la generació de tiquet SAML és necessari realitzar la instal·lació descrita a l'apartat [Guia instal·lació llibreries HC3SA] (https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide) 
+> Per a la generació de tiquet SAML és necessari realitzar la instal·lació descrita a l'apartat [Guia instal·lació llibreries HC3SA] (https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide). 
 
-#### Esquema
+#### Esquema Producció
 
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_EjemploSAML_Salida.png)
+
+#### Components
+###### WiFIS Router
+Igual que en l'exemple anterior, rep un missatge *WiFIS GenericReq* i el reenvia on correspongui:
+* Si el paràmetre *SAMLJava* està marcat en la configuració, sol·licitarà al *Business Operation SAMLjava* la generació d'una capçalera SAML.
+
+###### SAMLjava
+Retorna una capçalera SAML que pot utilitzar-se en una trucada a webservice WiFIS:
+* El paràmetre *ConfigurationFile* indica quin fitxer de configuració s'utilitzarà en invocar a la llibreria HC3SA.
+* El paràmetre *ParameterFile* indica quin fitxer de paràmetres s'utilitzarà en invocar a la llibreria HC3SA.
+
+###### JavaGateway
+Servei que s'encarrega de gestionar la connexió amb la JVM del servidor per invocar llibreries Java externes.
+* Els detalls de com configurar aquest component es descriuen en l'apartat [Guia instal·lació llibreries HC3SA] (https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide). 
+

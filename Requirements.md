@@ -9,7 +9,7 @@ The items below are required to install the package *WiFIS Easy Connect*:
 
 Per instal·lar el paquet *WiFIS Easy Connect* es requereixen els següents punts:
 * InterSystems Ensemble versió >= 2013.1
-* Estàndard d'interoperabilitat WiFIS versión 2.0.1
+* Estàndard d'interoperabilitat WiFIS versió 2.0.1
 * [InterSystems Tool Box (ITB)](https://github.com/intersystems-ib/ITB) versió >= 1.9
     * ITB s'utilitza per treballar amb HL7v2.5XML ([Veure secció](https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#intersystems-tool-box-itb-1)).
     * NOTA: si ja es compta amb una producció d'Ensemble que utilitza uns altres mètodes per convertir a HL7 en format XML es poden utilitzar igualment els components *WiFIS Easy Connect* sense utilitzar els components ITB.

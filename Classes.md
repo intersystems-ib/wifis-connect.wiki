@@ -73,11 +73,11 @@
 | Component | Description |
 |---|---|
 |*WiFIS.V201.BS.Service*| Superclase de tots els *Business Service* de *WiFIS*.<br>Implementa el comportament comú.|  
-|*WiFIS.V201.BS.Cites.CitesSoap*|WebService generat para Cites|
-|*WiFIS.V201.BS.ConsultaDades.ConsultaDadesSoap*|WebService generat para ConsultaDades|
-|*WiFIS.V201.BS.Derivacions.DerivacionsSoap*|WebService generat para Derivacions|
-|*WiFIS.V201.BS.Laboratori.LaboratoriSoap*|WebService generat para Laboratori|
-|*WiFIS.V201.BS.Notificacions.NotificacionsSoap*|WebService generat para Notificacions|
+|*WiFIS.V201.BS.Cites.CitesSoap*|WebService generat per a Cites|
+|*WiFIS.V201.BS.ConsultaDades.ConsultaDadesSoap*|WebService generat per a ConsultaDades|
+|*WiFIS.V201.BS.Derivacions.DerivacionsSoap*|WebService generat per a Derivacions|
+|*WiFIS.V201.BS.Laboratori.LaboratoriSoap*|WebService generat per a Laboratori|
+|*WiFIS.V201.BS.Notificacions.NotificacionsSoap*|WebService generat per a Notificacions|
 
 #### MISSATGES
 | Component | Description |
@@ -88,11 +88,11 @@
 | Component | Description |
 |---|---|
 |*WiFIS.V201.BO.WIFISHL7Port*|*Business Operation* que envia missatges a WebServices WiFIS.|
-|*WiFIS.V201.WSC.Cites.CitesSoap*|Client WebService para Cites|
-|*WiFIS.V201.WSC.ConsultaDades.ConsultaDadesSoap*|Client WebService para ConsultaDades|
-|*WiFIS.V201.WSC.Derivacions.DerivacionsSoap*|Client WebService para Derivacions|
-|*WiFIS.V201.WSC.Laboratori.LaboratoriSoap*|Client WebService para Laboratori|
-|*WiFIS.V201.WSC.Notificacions.NotificacionsSoap*|Client WebService para Notificacions|
+|*WiFIS.V201.WSC.Cites.CitesSoap*|Client WebService per a Cites|
+|*WiFIS.V201.WSC.ConsultaDades.ConsultaDadesSoap*|Client WebService per a ConsultaDades|
+|*WiFIS.V201.WSC.Derivacions.DerivacionsSoap*|Client WebService per a Derivacions|
+|*WiFIS.V201.WSC.Laboratori.LaboratoriSoap*|Client WebService per a Laboratori|
+|*WiFIS.V201.WSC.Notificacions.NotificacionsSoap*|Client WebService per a Notificacions|
 
 #### TRANSFORMACIONS DE DADES
 | Component | Description |

@@ -82,6 +82,8 @@ See more information at [ITB Wiki](https://github.com/intersystems-ib/ITB/wiki/I
     * Clic dret sobre icona en la barra de tasques.
     * Seleccionar Terminal
 
+      ![](https://www.intersystems.com/assets/sites/10/WiFIS_Terminal.png)
+
 2. Windows / Command line
 
     `C:\> cd c:\InterSystems\ENSEMBLE` <br>

@@ -23,7 +23,9 @@
 * És recomanable fer una prova simple per verificar que la llibreria funciona correctament en el servidor abans d'enllaçar-la amb Ensemble:
 
     1. Editar el fitxer *run.bat* o *run.sh* i modificar la secció *CONFIG* per establir les rutes de JDK i les llibreries del servidor.
+       ![](https://www.intersystems.com/assets/sites/10/WiFIS_RunBat.png)
     2. Editar fitxers de configuració de *hccsa.properties* i *parameters.properties* segons sigui necessari.
+       ![](https://www.intersystems.com/assets/sites/10/WiFIS_hccsa.prop_.png)
     3. Executar *run.bat* o *run.sh* i comprovar que s'imprimeix per pantalla la capçalera SAML generada.
     4. L'execució de la prova genera el fitxer *classpath.txt* que conté la ruta exacta a les llibreries que s'han utilitzat com *CLASSPATH* i que s'han de tenir en compte a l'hora de configurar el Java Gateway en Ensemble.
 

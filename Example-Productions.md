@@ -28,3 +28,15 @@
     * Si el paràmetre *TargetConfigName* està definit, envia tots els missatges al component que s'hagi configurat.
     * En un altre cas, en funció del contingut del missatge ho enviarà al *WiFIS X BO* que correspongui.
         * Si en la taula *Centros* s'ha definit una URL específica per a un centre i el missatge està dirigit a aquest centre s'utilitzarà la URL definida en la taula *Centros*.
+
+###### WiFIS X BO
+* Operació que és un client de WebService i envia missatges SOAP.
+* Si el paràmetre *WebServiceURL* està definit, envia tots els missatges a aquesta URL.
+* Si *WiFIS Router* ha afegit una URL específica perquè ha trobat una configuració en la taula Centres, utilitzarà la URL afegida per *WiFIS Router*.
+
+###### WIFIS.V.BS.X
+* Servei que és un WebService i rep missatges SOAP.
+* Construeix un *WiFIS GenericReq* i ho envia a *WiFIS Procesar Msg*.
+
+###### WiFIS Procesar Msg
+* Rep un *WiFIS GenericReq*, ho transforma a ER7 i ho envia a *Escribir HL7 ER7 Fichero* i *Escribir HL7 XML Fichero*.

@@ -40,3 +40,16 @@
 
 ###### WiFIS Procesar Msg
 * Rep un *WiFIS GenericReq*, ho transforma a ER7 i ho envia a *Escribir HL7 ER7 Fichero* i *Escribir HL7 XML Fichero*.
+
+###### Escribir HL7 ER7 Fichero
+* Rep un missatge HL7 i ho escriu en un fitxer en format ER7.
+
+###### Escribir HL7 XML Fichero
+* Rep un missatge HL7 i ho escriu en un fitxer en format XML.
+
+#### Directoris
+La producció d'exemple utilitza (per defecte) els següents directoris:
+* *C:\Test\WIFIS\inHL7* – llegir missatges HL7 (ER7) d'entrada.
+* *C:\Test\WIFIS\archivedHL7* – arxivar missatges HL7 (ER7) d'entrada processats.
+* *C:\Test\WIFIS\outHL7* – escriure missatges HL7 (ER7 i XML) de sortida.
+* *C:\Test\WIFIS\val* – escriure informes de validació de missatges.

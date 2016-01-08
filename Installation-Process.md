@@ -6,6 +6,8 @@
     * Click right button over icon Ensemble in the taskbar.
     * Select *Terminal* option
 
+      ![](https://www.intersystems.com/assets/sites/10/WiFIS_Terminal.png)
+
 2. Windows / Command line
 
     `C:\> cd c:\InterSystems\ENSEMBLE` <br>

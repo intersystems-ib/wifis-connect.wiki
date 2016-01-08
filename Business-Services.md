@@ -38,5 +38,5 @@ La classe *WIFIS.BS.V1Service* és la super classe de tots els *Business Service
 #### Validació opcional de l'esquema XML
 * La definició SOAP de WiFIS defineix el cos del missatge com un *XML.Any* per permetre qualsevol tipus de HL7 sense haver de canviar la interfície SOAP. Això permet també enviar qualsevol XML que no compleixi amb HL7 sense que ho rebutgi el servei web.
 * Per facilitar les proves i la depuració existeix la possibilitat d'especificar un nom de fitxer d'esquema XML (paràmetre *XMLSchemaFile*)
-    * Aquest paràmetre indica la ruta d'un fitxer d'esquema XML que el servei web utilitzés per validar el format del missatge (quan el paràmetre *ValidateSchema* está activat).
+    * Aquest paràmetre indica la ruta d'un fitxer d'esquema XML que el servei web uitlitza per validar el format del missatge (quan el paràmetre *ValidateSchema* está activat).
 

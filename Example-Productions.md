@@ -3,7 +3,7 @@
     * Recull un fitxer HL7, ho transforma i ho envia a un webservice WiFIS. 
     * La pròpia producció també fa de webservice WiFIS de manera que recull el missatge ho transforma de tornada i ho escriu un fitxer com ER7 i com XML.
 
-##### Esquema
+#### Esquema
 * Esquema Producció Exemple per a enviament de missatges
 
   ![](https://www.intersystems.com/assets/sites/10/WiFIS_Ejemplo_Salida.png)
@@ -12,7 +12,7 @@
 
   ![](https://www.intersystems.com/assets/sites/10/WiFIS_Ejemplo_Entrada.png)
 
-##### Components
+#### Components
 ###### Leer HL7 ER7 Fitxer
 * Llegeix fitxers HL7 en format ER7 d'un directori i els envia a *WiFIS Crear Msg*.
 
@@ -47,14 +47,14 @@
 ###### Escribir HL7 XML Fichero
 * Rep un missatge HL7 i ho escriu en un fitxer en format XML.
 
-#### Directoris
+### Directoris
 La producció d'exemple utilitza (per defecte) els següents directoris:
 * *C:\Test\WIFIS\inHL7* – llegir missatges HL7 (ER7) d'entrada.
 * *C:\Test\WIFIS\archivedHL7* – arxivar missatges HL7 (ER7) d'entrada processats.
 * *C:\Test\WIFIS\outHL7* – escriure missatges HL7 (ER7 i XML) de sortida.
 * *C:\Test\WIFIS\val* – escriure informes de validació de missatges.
 
-#### URLs i credencials
+### URLs i credencials
 * Els components que envien missatges SOAP als WebServices de WiFIS han de configurar-se per utilitzar una URL i unes credencials.
 * La URL ha de coincidir amb l'adreça, port i aplicació on en el Ensemble on s'instal·li la producció estiguin disponibles els WebServices (inclosos també amb la producció).
 * Les credencials han d'utilitzar-se si el Ensemble on s'instal·li la producció demana usuari i contrasenya per accedir a l'aplicació web.

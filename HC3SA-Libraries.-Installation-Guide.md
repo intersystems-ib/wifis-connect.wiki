@@ -14,10 +14,10 @@
 |**/**|hc3saSamlProxy.jar|Proxy will use Ensemble to invoke generating SAML header from libraries HC3SA.|
 ||run.bat<br>run.sh|Script to run a simple test using *hc3saSamlProxy.jar* <br> *run.bat* for Windows and *run.sh* for Unix|
 
-#### Configuració
+#### Configuration
 ##### Java Development Kit
-* Ha d'instal·lar-se en el servidor *Ensemble un Java Development Kit* versió 8.
-* Les proves s'han realitzat amb la versió *jdk1.8.0_65*.
+* *Java Development Kit version 8* must be installed on the Ensemble server.
+* The tests were performed with version *jdk1.8.0_65*.
 
 ##### Execució de Prova Simple
 * És recomanable fer una prova simple per verificar que la llibreria funciona correctament en el servidor abans d'enllaçar-la amb Ensemble:

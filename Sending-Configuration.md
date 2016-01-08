@@ -5,7 +5,7 @@
 * In case you need to send messages directly to a center instead of going through the central platform, it is possible to set the URLs for that specific centre.
 * *WiFIS Easy Connect* includes an application for managing the configuration table of centres: <br> `http://<server>:<port>/csp/<namespace>/WiFIS.V20.Web.ConfigCentro.cls`
 
-`FIGURE CENTRES CONFIGURATION`
+![](https://www.intersystems.com/assets/sites/10/WiFIS_mttoCentros.png)
 
 ***
 
@@ -16,4 +16,4 @@
 * En cas que es necessiti enviar els missatges d'un centre directament al seu propi WebService en lloc de passar per la plataforma central es poden configurar les URLs per a aquest centre específic.
 * *WiFIS Easy Connect* inclou una aplicació per gestionar la taula de configuració de centres: <br> `http://<server>:<port>/csp/<namespace>/WiFIS.V20.Web.ConfigCentro.cls`
 
-`FIGURE CENTRES CONFIGURATION`
+![](https://www.intersystems.com/assets/sites/10/WiFIS_mttoCentros.png)

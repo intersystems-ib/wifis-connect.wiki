@@ -9,7 +9,7 @@ The workflows currently defined are: *Cites*, *eConsultes*, *Laboratori*, *Deriv
     * A **Business Process** that determines which operation is necessary to send the message. 
     * The **Business Operation** implementing communication with WiFIS.
 
-`FIGURE: Messages sending (HIS -> WiFIS)`
+![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Salida.png)
 
 ### Receiving messages (WiFIS -> HIS)
 * The reception layer of *WiFIS Easy Connect* includes:

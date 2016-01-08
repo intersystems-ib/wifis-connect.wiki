@@ -65,4 +65,4 @@ La producció d'exemple utilitza (per defecte) els següents directoris:
 ### WiFIS.V201.Test.ProdSAML
 * Aquesta producció és exactament la mateixa producció que **WiFIS.V201.Test.Prod** però incorpora components i opcions per generar tiquet SAML.
 
->  	El apartado WiFIS.V201.Test.Prod detalla los componentes y configuraciones más importantes de la producción excepto los de SAML.
+>  	El apartado[ WiFIS.V201.Test.Prod](https://github.com/intersystems-ib/WiFIS/wiki/Example-Productions#wifisv201testprod) detalla los componentes y configuraciones más importantes de la producción excepto los de SAML.

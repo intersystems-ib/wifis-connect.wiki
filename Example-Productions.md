@@ -59,3 +59,5 @@ La producció d'exemple utilitza (per defecte) els següents directoris:
 * La URL ha de coincidir amb l'adreça, port i aplicació on en el Ensemble on s'instal·li la producció estiguin disponibles els WebServices (inclosos també amb la producció).
 * Les credencials han d'utilitzar-se si el Ensemble on s'instal·li la producció demana usuari i contrasenya per accedir a l'aplicació web.
     * Per crear una nova credencial: Portal de Gestión > Ensemble > Configurar Credenciales.
+
+      ![](https://www.intersystems.com/assets/sites/10/Wifis_credencials2.png)

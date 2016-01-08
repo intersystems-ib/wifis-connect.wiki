@@ -10,7 +10,7 @@
 ***
 
 #### Plataforma Central
-* Si tots els missatges han d'enviar-se a una plataforma central simplement s'ha de configurar com a URL per defecte de tots els *Business Operations* l'adreça de la plataforma central (per cada WebService).
+* Si tots els missatges han d'enviar-se a una plataforma central només s'ha de configurar com a URL per defecte de tots els *Business Operations* l'adreça de la plataforma central (per cada WebService).
 
 #### Missatges enviats a altres centres directament
 * En cas que es necessiti enviar els missatges d'un centre directament al seu propi WebService en lloc de passar per la plataforma central es poden configurar les URLs per a aquest centre específic.

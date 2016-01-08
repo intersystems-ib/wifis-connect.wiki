@@ -4,7 +4,7 @@
     * In the field **WebService Client Class** of the *Business Operation* configuration should be reported the name of the class to use.
 * When you send a message **WiFIS.Msg.GenericReq** to the *Business Operation* if the URL field is reported it will use this URL, otherwise it will use the default URLs configured in BO.
 
-![](![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Entrada.png))
+![](https://www.intersystems.com/assets/sites/10/BO-WiFIS.png)
 
 #### Classes of WebServices Clients
 * Every *WiFIS* workflow has his own WebService with his WSDL defined according to the specifications.
@@ -17,7 +17,7 @@
     * En la configuració del *Business Operation*, en el camp **WebService Client Class**, s'informa el nom de la classe proxy a usar.
 * Quan s'envia un missatge **WiFIS.Msg.GenericReq** al *Business Operation* si el camp URL està informat s'utilitzarà aquesta URL, en cas contrari s'utilitzarà la URL per defecte configurada en el BO.
 
-![](![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Entrada.png))
+![](https://www.intersystems.com/assets/sites/10/BO-WiFIS.png)
 
 #### Classes de clients de WebServices
 * Cada circuit *WiFIS* té el seu propi servei web amb el seu WSDL definida segons les especificacions. 

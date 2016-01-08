@@ -62,7 +62,7 @@
 
 |Directori|Fitxer(s)|Descripció|
 |---|---|---|
-|**/cert**|test.\*|Certificados de seguridad generados para hacer pruebas en WiFIS Easy Connect.<br>**¡ESTOS CERTIFICADOS NO SON VÁLIDOS PARA PRODUCCIÓN!**|
+|**/cert**|test.\*|Certificats de seguretat generats per fer proves en WiFIS Easy Connect.<br>**AQUESTS CERTIFICATS NO SÓN VÀLIDS PER A PRODUCCIÓ!**|
 |**/config**|hccsa.properties|Fitxer de configuració de la llibreria HC3SA (veure documentació [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
 ||parameters.properties|Fitxer que conté els atributs que s'inseriran en capçalera SAML (veure atributs obligatoris en documentació [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
 |**/lib**|\*.jar|Llibreries necessàries per a l'execució de HC3SA.|

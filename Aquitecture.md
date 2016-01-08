@@ -18,7 +18,7 @@ The workflows currently defined are: *Cites*, *eConsultes*, *Laboratori*, *Deriv
 * The transformation of HL7 message to suit the HIS is responsibility of the center (or the software developer) and can be implemented as part of the production.
 * The information returned by will be delivered to the WiFIS layer to generate there ACK response message.
 
-`FIGURE: Receiving Messages (HIS -> WiFIS)`
+![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Entrada.png)
 
 ***
 
@@ -34,7 +34,7 @@ Els circuits WiFIS definits actualment són: *Cites*, *eConsultes*, *Laboratori*
     * Un **Business Process** que determina a qué operació cal enviar el missatge.
     * Els **Business Operation** que implementen la comunicació amb WiFIS.
 
-`FIGURE: Messages sending (HIS -> WiFIS)`
+![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Salida.png)
 
 ### Recepció de missatges (WiFIS -> HIS)
 * La capa de recepció *WiFIS Easy Connect* inclou:
@@ -43,4 +43,4 @@ Els circuits WiFIS definits actualment són: *Cites*, *eConsultes*, *Laboratori*
 * La transformació del missatge *HL7 per adaptar-ho al HIS és responsabilitat del centre (o del desenvolupador del programari) i pot implementar-se com a part de la producció.
 * El que retorni el HIS es lliuréś a la capa WiFIS per generar allí el missatge ACK de resposta.
 
-`FIGURE: Receiving Messages (HIS -> WiFIS)`
+![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Entrada.png)

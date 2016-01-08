@@ -108,7 +108,7 @@
 #### ESQUEMES HL7
 | Component | Description |
 |---|---|
-|*WIFIS.hl7*|Esquema HL7 (estén d'estàndard 2.5) específic per WiFIS. <br>Conté modificació en OBX.5 perquè la seva estructura de dades depengui del definit en OBX.2 i s'exporti converteixi a format XML correctament.<br>Inclou a més algunes de les taules d'usuari definides en WIFIS.|
+|*WIFIS.hl7*|Esquema HL7 (estén d'estàndard 2.5) específic per WiFIS. <br>Conté modificació en OBX.5 perquè la seva estructura de dades depengui del definit en OBX.2 i s'exporti correctament convertit a format XML.<br>Inclou a més algunes de les taules d'usuari definides en WIFIS.|
 
 #### UTILITATS
 | Component | Description |

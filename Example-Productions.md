@@ -1,7 +1,7 @@
 ### WiFIS.V201.Test.Prod
 * *WiFIS Easy Connect* inclou una producció d'exemple per poder provar els diferents components. De forma resumida la producció fa el següent:
-    * Recull un fitxer HL7, ho transforma i ho envia a un webservice WiFIS. 
-    * La pròpia producció també fa de webservice WiFIS de manera que recull el missatge ho transforma de tornada i ho escriu un fitxer com ER7 i com XML.
+    * Recull un fitxer HL7, el transforma i l'envia a un webservice WiFIS. 
+    * La pròpia producció també fa de webservice WiFIS de manera que recull el missatge el transforma de tornada i l´escriu en un fitxer com ER7 i com XML.
 
 #### Esquema
 * Esquema Producció Exemple per a enviament de missatges
@@ -20,13 +20,13 @@
 * Llegeix fitxers HL7 en format XML d'un directori i els envia a *WiFIS Crear Msg*.
 
 ###### WiFIS Crear Msg
-* Rep un missatge HL7, ho converteix a XML i construeix un *WiFIS GenericReq*.
+* Rep un missatge HL7, el converteix a XML i construeix un *WiFIS GenericReq*.
 * Envia el *WiFIS GenericReq* a *WiFIS Router*.
 
 ###### WiFIS Router
 * Rep un missatge *WiFIS GenericReq* i el reenvía on correspongui:
     * Si el paràmetre *TargetConfigName* està definit, envia tots els missatges al component que s'hagi configurat.
-    * En un altre cas, en funció del contingut del missatge ho enviarà al *WiFIS X BO* que correspongui.
+    * En un altre cas, en funció del contingut del missatge l'enviarà al *WiFIS X BO* que correspongui.
         * Si en la taula *Centros* s'ha definit una URL específica per a un centre i el missatge està dirigit a aquest centre s'utilitzarà la URL definida en la taula *Centros*.
 
 ###### WiFIS X BO
@@ -36,16 +36,16 @@
 
 ###### WIFIS.V.BS.X
 * Servei que és un WebService i rep missatges SOAP.
-* Construeix un *WiFIS GenericReq* i ho envia a *WiFIS Procesar Msg*.
+* Construeix un *WiFIS GenericReq* i l'envia a *WiFIS Procesar Msg*.
 
 ###### WiFIS Procesar Msg
-* Rep un *WiFIS GenericReq*, ho transforma a ER7 i ho envia a *Escribir HL7 ER7 Fichero* i *Escribir HL7 XML Fichero*.
+* Rep un *WiFIS GenericReq*, el transforma a ER7 i l'envia a *Escribir HL7 ER7 Fichero* i *Escribir HL7 XML Fichero*.
 
 ###### Escribir HL7 ER7 Fichero
-* Rep un missatge HL7 i ho escriu en un fitxer en format ER7.
+* Rep un missatge HL7 i l'escriu en un fitxer en format ER7.
 
 ###### Escribir HL7 XML Fichero
-* Rep un missatge HL7 i ho escriu en un fitxer en format XML.
+* Rep un missatge HL7 i l'escriu en un fitxer en format XML.
 
 ### Directoris
 La producció d'exemple utilitza (per defecte) els següents directoris:
@@ -56,7 +56,7 @@ La producció d'exemple utilitza (per defecte) els següents directoris:
 
 ### URLs i credencials
 * Els components que envien missatges SOAP als WebServices de WiFIS han de configurar-se per utilitzar una URL i unes credencials.
-* La URL ha de coincidir amb l'adreça, port i aplicació on en el Ensemble on s'instal·li la producció estiguin disponibles els WebServices (inclosos també amb la producció).
+* La URL ha de coincidir amb l'adreça, port i aplicació del Ensemble on s'instal·li la producció estiguin disponibles els WebServices (inclosos també amb la producció).
 * Les credencials han d'utilitzar-se si el Ensemble on s'instal·li la producció demana usuari i contrasenya per accedir a l'aplicació web.
     * Per crear una nova credencial: Portal de Gestión > Ensemble > Configurar Credenciales.
 

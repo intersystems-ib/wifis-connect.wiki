@@ -1,4 +1,4 @@
-#### WiFIS.V201.Test.Prod
+### WiFIS.V201.Test.Prod
 * *WiFIS Easy Connect* inclou una producció d'exemple per poder provar els diferents components. De forma resumida la producció fa el següent:
     * Recull un fitxer HL7, ho transforma i ho envia a un webservice WiFIS. 
     * La pròpia producció també fa de webservice WiFIS de manera que recull el missatge ho transforma de tornada i ho escriu un fitxer com ER7 i com XML.

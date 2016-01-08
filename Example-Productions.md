@@ -53,3 +53,9 @@ La producció d'exemple utilitza (per defecte) els següents directoris:
 * *C:\Test\WIFIS\archivedHL7* – arxivar missatges HL7 (ER7) d'entrada processats.
 * *C:\Test\WIFIS\outHL7* – escriure missatges HL7 (ER7 i XML) de sortida.
 * *C:\Test\WIFIS\val* – escriure informes de validació de missatges.
+
+#### URLs i credencials
+* Els components que envien missatges SOAP als WebServices de WiFIS han de configurar-se per utilitzar una URL i unes credencials.
+* La URL ha de coincidir amb l'adreça, port i aplicació on en el Ensemble on s'instal·li la producció estiguin disponibles els WebServices (inclosos també amb la producció).
+* Les credencials han d'utilitzar-se si el Ensemble on s'instal·li la producció demana usuari i contrasenya per accedir a l'aplicació web.
+    * Per crear una nova credencial: Portal de Gestión > Ensemble > Configurar Credenciales.

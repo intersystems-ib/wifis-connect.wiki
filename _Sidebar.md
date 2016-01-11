@@ -33,8 +33,8 @@
 
 ***
 
-* Inici
-* Instalació
+* [Inici](https://github.com/intersystems-ib/WiFIS/wiki)
+* [Instalació](https://github.com/intersystems-ib/WiFIS/wiki/Instalaci%C3%B3)
 * Començament
   * Enviament de missatges
   * Recepció de missatges

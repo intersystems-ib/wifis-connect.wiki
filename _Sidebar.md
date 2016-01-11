@@ -1,3 +1,4 @@
+## OLD
 * [Home] (https://github.com/intersystems-ib/WiFIS/wiki)
 * [Requirements] (https://github.com/intersystems-ib/WiFIS/wiki/Requirements)
 * [Arquitecture] (https://github.com/intersystems-ib/WiFIS/wiki/Aquitecture)
@@ -15,3 +16,33 @@
 * [Classes] (https://github.com/intersystems-ib/WiFIS/wiki/Classes)
 * [Installation Process] (https://github.com/intersystems-ib/WiFIS/wiki/Installation-Process)
 * [HC3SA Installation Guide] (https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide)
+
+## NEW
+* Home (What is it, Requirements)
+* Installation (ITB, Installation, HC3SA)
+* Getting Started
+    * Sending Messages (include examples)
+    * Receiving Messages (include examples)
+* Reference
+    * Messages
+    * Business Services
+    * Business Operations
+    * Data Transformations
+    * Configuration
+    * Classes
+
+***
+
+* Inici
+* Instalació
+* Començament
+  * Enviament de missatges
+  * Recepció de missatges
+* Referència
+  * Missatges
+  * Business Services
+  * Business Operations
+  * Data Transformations
+  * Configuració
+  * Classes
+  

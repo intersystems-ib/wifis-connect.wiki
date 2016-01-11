@@ -9,7 +9,7 @@ Included files in the zip:
 
 |Directory|File(s)|Description|
 |---|---|---|
-|**/cert**|test.\*|Security certificates generated for testing in *WiFIS Easy Connect*.<br>**THESE CERTIFICATES ARE NOT VALID FOR PRODUCTION!**|
+|**/cert**|test.\*|Security certificates generated for testing in *WiFIS Easy Connect*.<br>*THESE CERTIFICATES ARE NOT VALID FOR LIVE ENVIRONMENT!*|
 |**/config**|hccsa.properties|Configuration file from HC3SA library (see documentation [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
 ||parameters.properties|File containing the attributes that will be included into SAML header (see attributes required documentation [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
 |**/lib**|\*.jar|Needed Libraries for HC3SA execution.|

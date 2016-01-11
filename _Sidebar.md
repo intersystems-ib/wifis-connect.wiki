@@ -18,11 +18,11 @@
 * [HC3SA Installation Guide] (https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide)
 
 ## NEW
-* Home (What is it, Requirements)
-* Installation (ITB, Installation, HC3SA)
+* [Home](https://github.com/intersystems-ib/WiFIS/wiki)
+* Installation
 * Getting Started
-    * Sending Messages (include examples)
-    * Receiving Messages (include examples)
+    * Sending Messages
+    * Receiving Messages
 * Reference
     * Messages
     * Business Services

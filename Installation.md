@@ -21,8 +21,8 @@ Unzip downloaded file in a temporary location (e.g. *C:\Temp*).
 
 ```
     ENSEMBLE>do $system.OBJ.Load("C:\Temp\WiFIS-master\cache\cls\WiFIS\V201\Utils\Installer.xml","c")
-    Load started on 01/11/2016 20:21:20
-    Loading file C:\Temp\WiFIS-master\cache\cls\WiFIS\V201\Utils\Installer.xml as xml
+    Load started on 01/11/2016 20:38:35
+    Loading file C:\Users\afuentes\Documents\ISC\workspace\WiFIS\cache\cls\WiFIS\V201\Utils\Installer.xml as xml
     Imported class: WiFIS.V201.Utils.Installer
     Compiling class WiFIS.V201.Utils.Installer
     Compiling routine WiFIS.V201.Utils.Installer.1
@@ -31,19 +31,18 @@ Unzip downloaded file in a temporary location (e.g. *C:\Temp*).
 
 # Run installer
 ```
-    ENSEMBLE>set wifis="C:\Temp\WiFISEasyConnect_2.6_2014" 
-    ENSEMBLE>do ##class(WiFIS.V201.Utils.Installer).Run(wifis)
-    [2015-11-16 11:00:41] WiFISEasyConnect Installer started 
-    [2015-11-16 11:00:41] Install Files started
-    [2015-11-16 11:00:41] __Importing includes...done 
-    [2015-11-16 11:00:41] __Importing classes...done 
-    [2015-11-16 11:01:27] __Importing hl7 schema...done 
-    [2015-11-16 11:01:30] __Importing lookup tables...done 
-    [2015-11-16 11:01:30] Install Files ended
-    [2015-11-16 11:01:30] WiFISEasyConnect Checking started 
-    [2015-11-16 11:01:30] __WiFIS.Info.VERSION=2.6 
-    [2015-11-16 11:01:30] __WiFIS.Info.ITBMINVERSION=1.9 
-    [2015-11-16 11:01:30] WiFISEasyConnect Checking ended 
-    [2015-11-16 11:01:30] WiFISEasyConnect Installer ended 
-    [2015-11-16 11:01:30] Status=OK
+    ENSEMBLE>do ##class(WiFIS.V201.Utils.Installer).Run("C:\Temp\WiFIS-master\cache\")
+    [2016-01-11 20:38:49] WiFISEasyConnect Installer started
+    [2016-01-11 20:38:49] Install Files started
+    [2016-01-11 20:38:49] __Importing includes...done
+    [2016-01-11 20:38:50] __Importing classes...done
+    [2016-01-11 20:39:00] __Importing hl7 schema...done
+    [2016-01-11 20:39:01] __Importing lookup tables...done
+    [2016-01-11 20:39:01] Install Files ended
+    [2016-01-11 20:39:01] WiFISEasyConnect Checking started
+    [2016-01-11 20:39:01] __WiFIS.Info.VERSION=2.6
+    [2016-01-11 20:39:01] __WiFIS.Info.ITBMINVERSION=1.9
+    [2016-01-11 20:39:01] WiFISEasyConnect Checking ended
+    [2016-01-11 20:39:01] WiFISEasyConnect Installer ended
+    [2016-01-11 20:39:01] Status=OK
 ```

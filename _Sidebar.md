@@ -19,8 +19,7 @@
 
 ## NEW
 * [Home](https://github.com/intersystems-ib/WiFIS/wiki)
-* Installation
-  * [WiFIS Easy Connect](https://github.com/intersystems-ib/WiFIS/wiki/Installation)
+* [Installation](https://github.com/intersystems-ib/WiFIS/wiki/Installation)
   * [SAML Libraries](https://github.com/intersystems-ib/WiFIS/wiki/SAML-libraries)
 * [Getting Started](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started)
     * Sending Messages

@@ -1,9 +1,11 @@
 # HC3SA (HC3 Security Agent)
-* WiFIS messages for central platform **i-SISS.cat** must meet certain security requirements and incorporate a header SAML with the specifications detailed in the documentation [TicSalut](http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat).
-* The *Departament de Salut* of the Generalitat of Catalonia provides a Java and .NET libraries (*HC3 Security Agent*) to generate the header SAML, necessary to connect to the central platform.
-* You can find below how to include these libraries into *WiFIS Easy Connect* for use in generating SAML header when sending *WiFIS* messages.
+* WiFIS messages for central platform **i-SISS.cat** must meet specific security requirements and incorporate a SAML header as described in [TicSalut](http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat).
+* The *Departament de Salut* of the Generalitat of Catalonia provides a Java and .NET libraries (*HC3 Security Agent*) to generate the header SAML, needed to connect to the central platform.
 
 # Download files
+Download the **HC3SA_java.zip** file available as external download in the latest released version of *WiFIS Easy Connect*.  
+
+Included files in the zip:  
 
 |Directory|File(s)|Description|
 |---|---|---|

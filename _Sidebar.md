@@ -19,7 +19,7 @@
 
 ## NEW
 * [Home](https://github.com/intersystems-ib/WiFIS/wiki)
-* Installation
+* [Installation](https://github.com/intersystems-ib/WiFIS/wiki/Installation)
 * Getting Started
     * Sending Messages
     * Receiving Messages

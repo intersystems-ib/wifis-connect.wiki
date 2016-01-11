@@ -20,7 +20,7 @@
 ## NEW
 * [Home](https://github.com/intersystems-ib/WiFIS/wiki)
 * [Installation](https://github.com/intersystems-ib/WiFIS/wiki/Installation)
-* Getting Started
+* [Getting Started](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started)
     * Sending Messages
     * Receiving Messages
 * Reference
@@ -35,7 +35,7 @@
 
 * [Inici](https://github.com/intersystems-ib/WiFIS/wiki)
 * [Instalació](https://github.com/intersystems-ib/WiFIS/wiki/Instalaci%C3%B3)
-* Començament
+* [Començament](https://github.com/intersystems-ib/WiFIS/wiki/Comen%C3%A7ament)
   * Enviament de missatges
   * Recepció de missatges
 * Referència

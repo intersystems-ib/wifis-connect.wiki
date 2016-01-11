@@ -1,71 +1,38 @@
 # Requirements
-The items below are required to install the package *WiFIS Easy Connect*:
-* InterSystems Ensemble version >= 2013.1
-* WiFIS interoperability standard version 2.0.1
-* [InterSystems Tool Box (ITB)](https://github.com/intersystems-ib/ITB) version >= 1.9
-    * ITB is required to work with HL7v2.5XML ([View Section] (https://github.com/intersystems-ib/WiFIS/wiki/Data-Transformations#intersystems-tool-box-itb)).
-    * **NOTE**: if you already have an Ensemble production using other methods to convert HL7 XML format may also be used Easy Connect WiFIS components without using the ITB components.
+* [InterSystems Ensemble](http://www.intersystems.com/our-products/ensemble/ensemble-overview/) version >= 2013.1
+* [InterSystems Tool Box (ITB)](https://github.com/intersystems-ib/ITB) version >= 1.9  
+ITB is used to convert HL7 v2.5 messages in XML format to `EnsLib.HL7.Message` and viceversa.  
 
-# Installation
-#### 1. Uncompress installation files
-* Uncompress Installation File *WiFISEasyConnect_Install_version_####.zip* in an temporal directory (i.e. `C:\Temp\`)
+# Install ITB package
+* Install ITB in the **same namespace** where you want to install *WiFIS Easy Connect*.
+* Follow [ITB installation instructions](https://github.com/intersystems-ib/ITB/wiki/Installation---Upgrade)
 
-#### 2. Open Ensemble Terminal Session
-1. Windows / Ensemble Launcher
-    * Click right button over icon Ensemble in the taskbar.
-    * Select *Terminal* option
+# Download installation files
+Get latest version. [Download](https://github.com/intersystems-ib/WiFIS/archive/master.zip) 
 
-      ![](https://www.intersystems.com/assets/sites/10/WiFIS_Terminal.png)
+# Unzip installation files
+Unzip downloaded file in a temporary location (e.g. *C:\Temp*).
 
-2. Windows / Command line
+# Load installer
+* Open an Ensemble Terminal session
+* In the Terminal session
+  * Change to a namespace where [ITB](https://github.com/intersystems-ib/ITB) is installed (e.g. *ENSEMBLE*).  
+  * Load the installer:
 
-    `C:\> cd c:\InterSystems\ENSEMBLE` <br>
-     `c:\InterSystems\Ensemble>ccontrol cterminal ENSEMBLE`
-
-3. Unix / Linux / Command line
-
-    `[root@redhat1 ~]# ccontrol session ENSEMBLE`
-     
-#### 3. ITB (InterSystems Tool Box) Installation
-* Using terminal, load the ITB installer (i.e. namespace ENSEMBLE):
 ```
-    USER>zn "ENSEMBLE"
-    ENSEMBLE>do $system.OBJ.Load("C:\Temp\ITB_1.9_2014\cls\ITB\Installer.xml","c")
-    Load started on 16/11/2015 11:34:05
-    Loading file C:\Temp\ITB_1.9_2014\cls\ITB\Installer.xml as xml Imported class: ITB.Installer
-    Compiling class ITB.Installer
-    Compiling routine ITB.Installer.1
-    Load finished successfully.
-```
-See more information at [ITB Wiki](https://github.com/intersystems-ib/ITB/wiki/Installation---Upgrade).
-
-* Run Installer
-```
-    ENSEMBLE>set itb="C:\Temp\ITB_1.9_2014" 
-    ENSEMBLE>do ##class(ITB.Installer).Run(itb) 
-    ...
-    [2015-11-16 11:35:26] ITB UnitTest ended 
-    [2015-11-16 11:35:26] ITB Installer ended 
-    [2015-11-16 11:35:26] Status=OK
-```
-
-#### 4. WiFIS Easy Connect Installation
-* Load WiFIS Easy Connect Installer:
-```
-    ENSEMBLE>do $system.OBJ.Load("C:\Temp\WiFISEasyConnect_2.6_2014\cls\WiFIS\V201\Utils\Installer.x ml","c")
-
-    Load started on 16/11/2015 11:00:14
-    Loading file C:\Temp\WiFISEasyConnect_2.5_2014\cls\WiFIS\V201\Utils\Installer.xml as xml
+    ENSEMBLE>do $system.OBJ.Load("C:\Temp\WiFIS-master\cache\cls\WiFIS\V201\Utils\Installer.xml","c")
+    Load started on 01/11/2016 20:21:20
+    Loading file C:\Temp\WiFIS-master\cache\cls\WiFIS\V201\Utils\Installer.xml as xml
     Imported class: WiFIS.V201.Utils.Installer
     Compiling class WiFIS.V201.Utils.Installer
     Compiling routine WiFIS.V201.Utils.Installer.1
     Load finished successfully.
 ```
-* Execute Installer:
+
+# Run installer
 ```
     ENSEMBLE>set wifis="C:\Temp\WiFISEasyConnect_2.6_2014" 
     ENSEMBLE>do ##class(WiFIS.V201.Utils.Installer).Run(wifis)
-
     [2015-11-16 11:00:41] WiFISEasyConnect Installer started 
     [2015-11-16 11:00:41] Install Files started
     [2015-11-16 11:00:41] __Importing includes...done 

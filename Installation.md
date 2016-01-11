@@ -46,3 +46,6 @@ Unzip downloaded file in a temporary location (e.g. *C:\Temp*).
     [2016-01-11 20:39:01] WiFISEasyConnect Installer ended
     [2016-01-11 20:39:01] Status=OK
 ```
+
+# SAML libraries configuration
+Please, follow documentation instructions: [documentation](https://github.com/intersystems-ib/WiFIS/wiki/SAML-libraries)

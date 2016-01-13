@@ -62,3 +62,20 @@ For instance, workflow *Derivacions* and action *DemanarNova*:
 | WiFIS Procesar Msg | Receives a *WiFIS GenericReq*, transforms it to ER7 and sends it to *Escribir HL7 ER7 Fichero* and *Escribir HL7 XML Fichero*. |
 | Escribir HL7 ER7 Fichero | Receives an `EnsLib.HL7.Message` and writes and HL7 file in ER7 format. |
 | Escribir HL7 XML Fichero | Receives an `EnsLib.HL7.Message` and writes and HL7 file in XML format. |
+
+***
+# SAML Example
+# WiFIS.V201.Test.ProdSAML
+* This production is the same as `WiFIS.V201.Test.Prod` except for the use of components that generates SAML header using *HC3SA* libraries.
+
+> It is required to follow [SAML Libraries installation](https://github.com/intersystems-ib/WiFIS/wiki/SAML-libraries) to have `WiFIS.V201.Test.ProdSAML` working. 
+
+![](https://www.intersystems.com/assets/sites/10/WiFIS_EjemploSAML_Salida.png)
+
+| Component | Description |
+| --------- | ----------- |
+| SAMLjava | Returns a SAML header which can be used to call to a WiFIS webservice. **ConfigurationFile**  indicates which configuration file will be used to invoke the library HC3SA. **ParameterFile** indicates which parameter file will be used used to invoke the library HC3SA. |
+
+###### JavaGateway
+Service that manages the connection to the server JVM to invoke external Java libraries.
+* The details about how to configure this component can be found in the section [HC3SA Installation Guide](https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide). 

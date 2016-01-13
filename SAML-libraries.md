@@ -1,6 +1,6 @@
 # HC3SA (HC3 Security Agent)
 * WiFIS messages for central platform **i-SISS.cat** must meet specific security requirements and incorporate a SAML header as described in [TicSalut](http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat).
-* The *Departament de Salut* of the Generalitat of Catalonia provides a Java and .NET libraries (*HC3 Security Agent*) to generate the header SAML, needed to connect to the central platform.
+* The *Departament de Salut* of the *Generalitat of Catalonia* provides a Java and .NET libraries (*HC3 Security Agent*) to generate the header SAML, needed to connect to the central platform.
 
 # Download files
 Download the **HC3SA_java.zip** file available as external download in the latest released version of *WiFIS Easy Connect*.  
@@ -9,12 +9,12 @@ Included files in the zip:
 
 |Directory|File(s)|Description|
 |---|---|---|
-|**/cert**|test.\*|Security certificates generated for testing in *WiFIS Easy Connect*.<br>*THESE CERTIFICATES ARE NOT VALID FOR LIVE ENVIRONMENT!*|
-|**/config**|hccsa.properties|Configuration file from HC3SA library (see [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
-||parameters.properties|File containing the attributes that will be included into SAML header (see [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
-|**/lib**|\*.jar|Needed Libraries for HC3SA execution.|
-|**/**|hc3saSamlProxy.jar|Proxy will use Ensemble to invoke generating SAML header from libraries HC3SA.|
-||run.bat<br>run.sh|Script to run a simple test using *hc3saSamlProxy.jar* <br> *run.bat* for Windows and *run.sh* for Unix|
+|**/cert**|`test.\*`|Security certificates generated for testing in *WiFIS Easy Connect*.<br>*THESE CERTIFICATES ARE NOT VALID FOR LIVE ENVIRONMENT!*|
+|**/config**|`hccsa.properties`|Configuration file from HC3SA library (see [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
+||`parameters.properties`|File containing the attributes that will be included into SAML header (see [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
+|**/lib**|`\*.jar`|Needed Libraries for HC3SA execution.|
+|**/**|`hc3saSamlProxy.jar`|Proxy to HC3SA libraries that will be used by Ensemble to generate SAML header.|
+||`run.bat`<br>`run.sh`|Script to run a simple test using *hc3saSamlProxy.jar* <br> *run.bat* for Windows and *run.sh* for Unix|
 
 # Java Development Kit
 * *Java Development Kit version 8* must be installed on the Ensemble server.

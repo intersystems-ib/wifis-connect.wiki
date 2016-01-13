@@ -1,22 +1,64 @@
-WiFIS has been developed based on specific web services and methods that send and receive HL7 version 2.5 in XML format.
-The workflows currently defined are: *Cites*, *eConsultes*, *Laboratori*, *Derivacions* and *ConsultaDades*.  
+# Message Basics
+* WiFIS has been developed based on specific web services and methods that send and receive HL7 v2.5 in XML format.  
+* *WiFIS Easy Connect* use `MHS.3 / HD.2` content on each message to identify workflow and action.  
 
-### Sending Messages
-* HIS transmits the information to an Ensemble Business Service with a mechanism that could be ad-hoc (files, SQL, TCP, etc.).
-* Data is transformed in Ensemble to a HL7 message (*EnsLib.HL7.Message*) and sent to the Shipping layer of *WiFIS Easy Connect*.
-* The transformation of information from the HIS to HL7 message to fulfill the WiFIS definition is the responsibility of the center (or the software developer) and can be implemented as part of the production.
-* The shipping layer of *WiFIS Easy Connect* includes:
-    * A **Data Transformation** to convert an HL7 message (*EnsLib.HL7.Message*) corresponding to the message WiFIS (HL7 XML v.2.5).
-    * A **Business Process** that determines which operation is necessary to send the message. 
-    * The **Business Operation** implementing communication with WiFIS.
+For instance, workflow *Derivacions* and action *DemanarNova*: 
+```XML
+<MSH.3>
+  <HD.1>HOSPITAL</HD.1>
+  <HD.2>#Derivacions#DemanarNova</HD.2>
+</MSH.3>
+```
 
+***
+
+# Sending Messages
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Salida.png)
 
-### Receiving messages
-* The reception layer of *WiFIS Easy Connect* includes:
-    * A Business Service (with own URL) for each of the interface workflows that will receive messages from WiFIS.
-    * A data transformation that converts WiFIS (HL7XMLv.2.5) messages into HL7 messages (ER7).
-* The transformation of HL7 message to suit the HIS is responsibility of the center (or the software developer) and can be implemented as part of the production.
-* The information returned by will be delivered to the WiFIS layer to generate there ACK response message.
+## Hospital components
+* HIS sends information to an Ensemble Business Service (TCP, SQL, files, etc.).
+* Data is transformed into an HL7 message (*EnsLib.HL7.Message*) following WiFIS requirements. 
+* HL7 message is sent to the *WiFIS Easy Connect* layer and it is delivered to WiFIS platform.
+  
+## WiFIS Easy Connect components
+* Data transformation to convert HL7 message (*EnsLib.HL7.Message*) to WiFIS HL7 v.2.5 XML message.
+* Business Process that determines which operation is needed to send the message. 
+* Business Operation that delivers message to WiFIS platform.
 
+## Example
+### WiFIS.V201.Test.Prod
+* Read an HL7 file, transform to WiFIS message and send it to a WiFIS webservice.
+![](https://www.intersystems.com/assets/sites/10/WiFIS_Ejemplo_Salida.png)
+
+| Component | Description |
+| --------- | ----------- |
+| Leer HL7 ER7 File | Reads Files HL7 in ER7 format from a directory and sends them to *WiFIS Crear Msg* |
+| Leer HL7 XML File | Reads Files HL7 in XML format from a directory and sends them to *WiFIS Crear Msg* |
+| WiFIS Crear Msg | Receives an HL7 message, transforms it to XML and build a *WiFIS GenericReq*. Sends *WiFIS GenericReq* to *WiFIS Router*. |
+| WiFIS Router | Receives a message *WiFIS GenericReq* and send it to the appropiate operation | 
+| WiFIS X BO | Operation which is a WebService client and sends SOAP messages |
+
+
+***
+
+# Receiving messages
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_Arch_Entrada.png)
+## WiFIS Easy Connect components
+* Business Service (WebService) for each workflows that will receive messages from WiFIS platform.
+* Data transformation that converts WiFIS messages into `EnsLib.HL7.Messages`.
+
+## Hospital components
+* Data transformation to convert WiFIS incoming `EnsLib.HL7.Message` to internal hospital format if needed.
+* Operation to send message to hospital system (e.g. SQL, HL7 TCP, files, etc.)
+
+## Example
+### WiFIS.V201.Test.Prod
+* Receives a message from WiFIS, transform to `EnsLib.HL7.Message` and writes it to file in ER7 and XML format.
+![](https://www.intersystems.com/assets/sites/10/WiFIS_Ejemplo_Entrada.png)
+
+| Component | Description |
+| --------- | ----------- |
+| WIFIS.V.BS.X | WebService that receives WiFIS messages. Build a *WiFIS GenericReq* and sends it to *WiFIS ProcesarMsg*|
+| WiFIS Procesar Msg | Receives a *WiFIS GenericReq*, transforms it to ER7 and sends it to *Escribir HL7 ER7 Fichero* and *Escribir HL7 XML Fichero*. |
+| Escribir HL7 ER7 Fichero | Receives an `EnsLib.HL7.Message` and writes and HL7 file in ER7 format. |
+| Escribir HL7 XML Fichero | Receives an `EnsLib.HL7.Message` and writes and HL7 file in XML format. |

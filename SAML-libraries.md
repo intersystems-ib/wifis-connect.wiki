@@ -21,7 +21,7 @@ Included files in the zip:
 * The tests were performed with version *jdk1.8.0_65*.
 
 # Simple Test Execution
-It is advisable to take a simple test to verify that the library works correctly on the server before linking with Ensemble:  
+Run included simple test to check that library works correctly on the server before linking with Ensemble:  
 
 1. Edit the file *run.bat* or *run.sh* to modify the section *CONFIG* to establish routes and JDK libraries server.  
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_RunBat.png)  

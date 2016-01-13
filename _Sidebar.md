@@ -22,6 +22,7 @@
 * [Installation](https://github.com/intersystems-ib/WiFIS/wiki/Installation)
   * [SAML Libraries](https://github.com/intersystems-ib/WiFIS/wiki/SAML-libraries)
 * [Getting Started](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started)
+    * Basic Messages
     * Sending Messages
     * Receiving Messages
 * Reference

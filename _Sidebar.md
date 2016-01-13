@@ -7,10 +7,4 @@
       * [Example](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#example)
     * [Receiving Messages](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#receiving-messages)
       * [Example](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#example-1)
-* Reference
-    * Messages
-    * Business Services
-    * Business Operations
-    * Data Transformations
-    * Configuration
-    * Classes
+    * [SAML Example](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#saml-example)

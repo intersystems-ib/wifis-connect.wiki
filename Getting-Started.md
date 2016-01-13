@@ -75,7 +75,4 @@ For instance, workflow *Derivacions* and action *DemanarNova*:
 | Component | Description |
 | --------- | ----------- |
 | SAMLjava | Returns a SAML header which can be used to call to a WiFIS webservice. **ConfigurationFile**  indicates which configuration file will be used to invoke the library HC3SA. **ParameterFile** indicates which parameter file will be used used to invoke the library HC3SA. |
-
-###### JavaGateway
-Service that manages the connection to the server JVM to invoke external Java libraries.
-* The details about how to configure this component can be found in the section [HC3SA Installation Guide](https://github.com/intersystems-ib/WiFIS/wiki/HC3SA-Libraries.-Installation-Guide). 
+| JavaGateway | Service that manages the connection to the server JVM to invoke external Java libraries. |

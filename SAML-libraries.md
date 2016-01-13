@@ -1,6 +1,6 @@
 # HC3SA (HC3 Security Agent)
-* WiFIS messages for central platform **i-SISS.cat** must meet specific security requirements and incorporate a SAML header as described in [TicSalut](http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat).
-* The *Departament de Salut* of the *Generalitat of Catalonia* provides a Java and .NET libraries (*HC3 Security Agent*) to generate the header SAML, needed to connect to the central platform.
+* WiFIS messages sent to **i-SISS.cat** central platform must meet specific security requirements and incorporate a SAML header as described in [TicSalut](http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat).
+* The *Departament de Salut (Generalitat of Catalonia)* provides **HC3 Security Agent** (Java and .NET libraries) to generate the required *SAML* header.
 
 # Download files
 Download the **HC3SA_java.zip** file available as external download in the latest released version of *WiFIS Easy Connect*.  
@@ -9,7 +9,7 @@ Included files in the zip:
 
 |Directory|File(s)|Description|
 |---|---|---|
-|**/cert**|`test.\*`|Security certificates generated for testing in *WiFIS Easy Connect*.<br>*THESE CERTIFICATES ARE NOT VALID FOR LIVE ENVIRONMENT!*|
+|**/cert**|`test.\*`|Security certificates generated only for testing purposes.<br>*THESE CERTIFICATES ARE NOT VALID FOR LIVE ENVIRONMENT!*|
 |**/config**|`hccsa.properties`|Configuration file from HC3SA library (see [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
 ||`parameters.properties`|File containing the attributes that will be included into SAML header (see [TicSalut] (http://www.ticsalut.cat/projectes/i-siss-cat/documents/8/document-on-sexplica-la-connectivitat-amb-i-sisscat)).|
 |**/lib**|`\*.jar`|Needed Libraries for HC3SA execution.|
@@ -18,18 +18,18 @@ Included files in the zip:
 
 # Java Development Kit
 * *Java Development Kit version 8* must be installed on the Ensemble server.
-* The tests were performed with version *jdk1.8.0_65*.
+* Tests were performed with *jdk1.8.0_65*.
 
 # Simple Test Execution
-Run included simple test to check that library works correctly on the server before linking with Ensemble:  
+Run included simple script to check that library works correctly on the server before linking with Ensemble:  
 
-1. Edit the file *run.bat* or *run.sh* to modify the section *CONFIG* to establish routes and JDK libraries server.  
+1. Edit the file *run.bat* or *run.sh* and modify the section *CONFIG* to set correct paths.  
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_RunBat.png)  
-2. Editing configuration files *hccsa.properties* and *parameters.properties* as needed.  
+2. Edit configuration files *hccsa.properties* and *parameters.properties* as needed.  
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_hccsa.prop_.png)  
-3. Execute *run.bat* or *run.sh* to check the screen output with the SAML header generated.  
+3. Execute *run.bat* or *run.sh* and check that SAML header is generated correctly.  
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_RunBat2.png)  
-4. The execution of the test generates the file *classpath.txt* that has the exact path to the libraries to use as *CLASSPATH* and they will be needed for Java Gateway in Ensemble configuration.  
+4. The execution of the test generates the file **classpath.txt** which content can be used as *CLASSPATH* value when configuring Java Gateway in Ensemble.  
 
 # Link libraries with Ensemble
 ## Java Gateway

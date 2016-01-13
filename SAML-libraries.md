@@ -45,7 +45,7 @@ Run included simple test to check that library works correctly on the server bef
 
 ## Import *JAR* into Ensemble:  
 * Studio > Tools > Complements > Java Gateway Wizard.   
-Use the **same port and classpath** as in *JavaGateway*.    
+Use the **same port** and **classpath** as in *JavaGateway*.    
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import1.png)  
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import2.png)  
 ![](https://www.intersystems.com/assets/sites/10/WiFIS_Import3.png)  

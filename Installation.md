@@ -1,6 +1,6 @@
 # Requirements
-* [InterSystems Ensemble](http://www.intersystems.com/our-products/ensemble/ensemble-overview/) version >= 2013.1
-* [InterSystems Tool Box (ITB)](https://github.com/intersystems-ib/ITB) version >= 1.9  
+* [InterSystems Ensemble](http://www.intersystems.com/our-products/ensemble/ensemble-overview/).
+* [InterSystems Tool Box (ITB)](https://github.com/intersystems-ib/ITB).  
 ITB is used to convert HL7 v2.5 messages in XML format to `EnsLib.HL7.Message` and viceversa.  
 
 # Install ITB package
@@ -11,7 +11,7 @@ ITB is used to convert HL7 v2.5 messages in XML format to `EnsLib.HL7.Message` a
 Get latest version. [Download](https://github.com/intersystems-ib/WiFIS/archive/master.zip) 
 
 # Unzip installation files
-Unzip downloaded file in a temporary location (e.g. *C:\Temp*).
+Unzip downloaded file into a temporary location (e.g. *C:\Temp*).
 
 # Load installer
 * Open an Ensemble Terminal session

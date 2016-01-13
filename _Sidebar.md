@@ -7,4 +7,4 @@
       * [Example](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#example)
     * [Receiving Messages](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#receiving-messages)
       * [Example](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#example-1)
-    * [SAML Example](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#saml-example)
+    * [SAML](https://github.com/intersystems-ib/WiFIS/wiki/Getting-Started#saml-example)

@@ -8,7 +8,9 @@ ITB is used to convert HL7 v2.5 messages in XML format to `EnsLib.HL7.Message` a
 * Follow [ITB installation instructions](https://github.com/intersystems-ib/ITB/wiki/Installation---Upgrade)
 
 # Download installation files
-Get latest version. [Download](https://github.com/intersystems-ib/WiFIS/archive/master.zip) 
+Depending on your Ensemble version download the correct release:
+* **Ensemble 2014 or 2015**: [v.2.6](https://github.com/intersystems-ib/WiFIS/releases/tag/v2.6)
+* **Ensemble 2013**: [v2.6-2013](https://github.com/intersystems-ib/WiFIS/releases/tag/v2.6-2013) 
 
 # Unzip installation files
 Unzip downloaded file into a temporary location (e.g. *C:\Temp*).
